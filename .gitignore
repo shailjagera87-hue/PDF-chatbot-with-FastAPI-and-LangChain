@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# Env file
+.env
+app/.env
+
+
+
+# Vector DB
+faiss_index/
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
